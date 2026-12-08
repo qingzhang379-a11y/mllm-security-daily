@@ -1,8 +1,8 @@
 {
   "meta": {
-    "total": 8,
+    "total": 4,
     "range": "last 30 days",
-    "last_updated": "2026-12-07T10:37:53Z"
+    "last_updated": "2026-12-08T12:28:42Z"
   },
   "news": [
     {
@@ -113,106 +113,6 @@
       "category_tag": "backdoor",
       "is_safe": true,
       "collected_at": "2026-11-11T08:30:52Z"
-    },
-    {
-      "id": "9935b35ab6c5",
-      "title": "BEAKER: An Expert-Curated Benchmark for Embodied Brains in Self-Driving Chemical Laboratories",
-      "abstract": "Self-Driving Chemical Laboratories (SDCLs) are moving chemical experimentation toward embodied automation, where machines must perceive laboratory scenes, reason about experimental states, and act under physical, procedural, and safety constraints. Although Multimodal Large Language Models (MLLMs) a",
-      "source": "arXiv Embodied-Robot-Safety",
-      "source_type": "arxiv_api",
-      "publish_date": "2026-11-04",
-      "category": "学术论文",
-      "is_backdoor": false,
-      "tags": [
-        "cs.AI",
-        "AI安全"
-      ],
-      "origin_url": "http://arxiv.org/abs/2611.06911v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.06911v1",
-      "arxiv_id": "2611.06911",
-      "is_today_new": true,
-      "created_at": "2026-11-05",
-      "security_tags": [
-        "security"
-      ],
-      "category_tag": "security",
-      "is_safe": true,
-      "collected_at": "2026-11-05T08:39:06Z"
-    },
-    {
-      "id": "c7388460127a",
-      "title": "Learn the rules: The hacker mindset",
-      "abstract": "Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust, teamwork, leadership, and why solving difficult problems requires curiosity, judgment, agility—and an understanding of the rules.\nThe post Learn the rules: The hacker mindse",
-      "source": "Microsoft Research",
-      "source_type": "rss",
-      "publish_date": "2026-11-03",
-      "category": "官方新闻",
-      "is_backdoor": false,
-      "tags": [
-        "Microsoft Research Podcast",
-        "AI安全"
-      ],
-      "origin_url": "https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset/",
-      "pdf_url": "",
-      "arxiv_id": "",
-      "is_today_new": true,
-      "created_at": "2026-11-04",
-      "security_tags": [
-        "security"
-      ],
-      "category_tag": "security",
-      "is_safe": true,
-      "collected_at": "2026-11-04T08:12:10Z"
-    },
-    {
-      "id": "22a73bc521d8",
-      "title": "PGuard: A Native, Streaming, and Plug-in Guardrail for Multimodal Large Language Models",
-      "abstract": "As streaming generation becomes the dominant serving paradigm for both text-only and multimodal large language models, ensuring safety throughout the generation process has become a critical challenge. We introduce PGuard, a native, streaming, and plug-in guardrail that transforms safety monitoring ",
-      "source": "arXiv LLM-Jailbreak",
-      "source_type": "arxiv_api",
-      "publish_date": "2026-11-02",
-      "category": "学术论文",
-      "is_backdoor": false,
-      "tags": [
-        "cs.CL",
-        "AI安全"
-      ],
-      "origin_url": "http://arxiv.org/abs/2611.02791v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.02791v1",
-      "arxiv_id": "2611.02791",
-      "is_today_new": true,
-      "created_at": "2026-11-03",
-      "security_tags": [
-        "security"
-      ],
-      "category_tag": "security",
-      "is_safe": true,
-      "collected_at": "2026-11-03T08:43:04Z"
-    },
-    {
-      "id": "06d322f33575",
-      "title": "PGuard: A Native, Streaming, and Plug-in Guardrail for Multimodal Large Language Models",
-      "abstract": "As streaming generation becomes the dominant serving paradigm for both text-only and multimodal large language models, ensuring safety throughout the generation process has become a critical challenge. We introduce PGuard, a native, streaming, and plug-in guardrail that transforms safety monitoring ",
-      "source": "arXiv LLM-Jailbreak",
-      "source_type": "arxiv_api",
-      "publish_date": "2026-11-02",
-      "category": "学术论文",
-      "is_backdoor": false,
-      "tags": [
-        "cs.CL",
-        "AI安全"
-      ],
-      "origin_url": "http://arxiv.org/abs/2611.02791v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.02791v2",
-      "arxiv_id": "2611.02791",
-      "is_today_new": true,
-      "created_at": "2026-11-04",
-      "security_tags": [
-        "security"
-      ],
-      "category_tag": "security",
-      "is_safe": true,
-      "collected_at": "2026-11-04T08:12:10Z"
     }
   ]
 }

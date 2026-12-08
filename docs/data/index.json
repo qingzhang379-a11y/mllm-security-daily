@@ -1,9 +1,9 @@
 {
   "meta": {
-    "total_count": 56,
-    "last_updated": "2026-12-07T10:37:53Z",
-    "today_new": 0,
-    "today_added": 0
+    "total_count": 57,
+    "last_updated": "2026-12-08T12:28:42Z",
+    "today_new": 1,
+    "today_added": 1
   },
   "ids": [
     "06ed47043b6f",
@@ -61,7 +61,8 @@
     "9e16f9f5d8cc",
     "18e467c53152",
     "368c51759e3f",
-    "2a4bbead5c61"
+    "2a4bbead5c61",
+    "1178402f7e06"
   ],
   "items": [
     {
@@ -151,6 +152,14 @@
       "category": "官方新闻",
       "is_backdoor": false,
       "source": "Microsoft Research"
+    },
+    {
+      "id": "1178402f7e06",
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "publish_date": "2026-10-19",
+      "category": "学术论文",
+      "is_backdoor": false,
+      "source": "arXiv Embodied-Robot-Safety"
     },
     {
       "id": "b9fedd743cd2",
