@@ -1,11 +1,38 @@
 {
   "meta": {
-    "total_count": 57,
-    "last_updated": "2026-12-08T12:28:42Z",
-    "today_new": 1,
-    "today_added": 1
+    "total_count": 60,
+    "last_updated": "2026-12-09T13:49:14Z",
+    "today_new": 3,
+    "today_added": 3
   },
   "news": [
+    {
+      "id": "d318a01be43f",
+      "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
+      "abstract": "Fine-tuning multimodal large language models (MLLMs) on externally supplied data exposes them to backdoor attacks. Existing defenses based on spatial attention concentration struggle with distributed visual and textual triggers, while post-hoc purification requires an additional fine-tuning run. We ",
+      "source": "arXiv Backdoor-Generic",
+      "source_type": "arxiv_api",
+      "publish_date": "2026-12-08",
+      "category": "学术论文",
+      "is_backdoor": true,
+      "tags": [
+        "cs.AI",
+        "后门专题",
+        "AI安全"
+      ],
+      "origin_url": "http://arxiv.org/abs/2612.13048v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13048v1",
+      "arxiv_id": "2612.13048",
+      "is_today_new": true,
+      "created_at": "2026-12-09",
+      "security_tags": [
+        "backdoor",
+        "security"
+      ],
+      "category_tag": "backdoor",
+      "is_safe": true,
+      "collected_at": "2026-12-09T13:49:14Z"
+    },
     {
       "id": "22a73bc521d8",
       "title": "PGuard: A Native, Streaming, and Plug-in Guardrail for Multimodal Large Language Models",
@@ -509,6 +536,32 @@
       "category_tag": "security",
       "is_safe": true,
       "collected_at": "2026-12-08T12:28:42Z"
+    },
+    {
+      "id": "04ccba52dfd1",
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "abstract": "With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust",
+      "source": "arXiv Embodied-Robot-Safety",
+      "source_type": "arxiv_api",
+      "publish_date": "2026-10-19",
+      "category": "学术论文",
+      "is_backdoor": false,
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "AI安全"
+      ],
+      "origin_url": "http://arxiv.org/abs/2612.08034v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.08034v2",
+      "arxiv_id": "2612.08034",
+      "is_today_new": true,
+      "created_at": "2026-12-09",
+      "security_tags": [
+        "security"
+      ],
+      "category_tag": "security",
+      "is_safe": true,
+      "collected_at": "2026-12-09T13:49:14Z"
     },
     {
       "id": "d869872ac90f",
@@ -1434,6 +1487,33 @@
       ],
       "category_tag": "security",
       "is_safe": true
+    },
+    {
+      "id": "d9e39bbef3e4",
+      "title": "The Shawshank Redemption of Embodied AI: Understanding and Benchmarking Indirect Environmental Jailbreaks",
+      "abstract": "The adoption of Vision-Language Models (VLMs) in embodied AI agents introduces new safety risks such as jailbreaking. Prior embodied jailbreak studies have largely focused on direct multimodal prompts, whereas how indirect instructions placed in physical scenes compromise safety alignment in embodie",
+      "source": "arXiv Embodied-Robot-Safety",
+      "source_type": "arxiv_api",
+      "publish_date": "2025-11-20",
+      "category": "学术论文",
+      "is_backdoor": false,
+      "tags": [
+        "cs.CR",
+        "cs.CY",
+        "cs.RO",
+        "AI安全"
+      ],
+      "origin_url": "http://arxiv.org/abs/2511.16347v2",
+      "pdf_url": "https://arxiv.org/pdf/2511.16347v2",
+      "arxiv_id": "2511.16347",
+      "is_today_new": true,
+      "created_at": "2026-12-09",
+      "security_tags": [
+        "security"
+      ],
+      "category_tag": "security",
+      "is_safe": true,
+      "collected_at": "2026-12-09T13:49:14Z"
     },
     {
       "id": "6c9627634600",

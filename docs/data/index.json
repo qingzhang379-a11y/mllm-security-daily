@@ -1,9 +1,9 @@
 {
   "meta": {
-    "total_count": 57,
-    "last_updated": "2026-12-08T12:28:42Z",
-    "today_new": 1,
-    "today_added": 1
+    "total_count": 60,
+    "last_updated": "2026-12-09T13:49:14Z",
+    "today_new": 3,
+    "today_added": 3
   },
   "ids": [
     "06ed47043b6f",
@@ -62,9 +62,20 @@
     "18e467c53152",
     "368c51759e3f",
     "2a4bbead5c61",
-    "1178402f7e06"
+    "1178402f7e06",
+    "d318a01be43f",
+    "04ccba52dfd1",
+    "d9e39bbef3e4"
   ],
   "items": [
+    {
+      "id": "d318a01be43f",
+      "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
+      "publish_date": "2026-12-08",
+      "category": "学术论文",
+      "is_backdoor": true,
+      "source": "arXiv Backdoor-Generic"
+    },
     {
       "id": "2a4bbead5c61",
       "title": "SteeringFrames: Innocuous Changes that Steer Multimodal Language Models",
@@ -155,6 +166,14 @@
     },
     {
       "id": "1178402f7e06",
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "publish_date": "2026-10-19",
+      "category": "学术论文",
+      "is_backdoor": false,
+      "source": "arXiv Embodied-Robot-Safety"
+    },
+    {
+      "id": "04ccba52dfd1",
       "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
       "publish_date": "2026-10-19",
       "category": "学术论文",
@@ -499,6 +518,14 @@
     },
     {
       "id": "4bf4101e16c9",
+      "title": "The Shawshank Redemption of Embodied AI: Understanding and Benchmarking Indirect Environmental Jailbreaks",
+      "publish_date": "2025-11-20",
+      "category": "学术论文",
+      "is_backdoor": false,
+      "source": "arXiv Embodied-Robot-Safety"
+    },
+    {
+      "id": "d9e39bbef3e4",
       "title": "The Shawshank Redemption of Embodied AI: Understanding and Benchmarking Indirect Environmental Jailbreaks",
       "publish_date": "2025-11-20",
       "category": "学术论文",
