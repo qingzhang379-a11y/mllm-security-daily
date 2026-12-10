@@ -1,9 +1,9 @@
 {
   "meta": {
-    "total_count": 60,
-    "last_updated": "2026-12-09T13:49:14Z",
-    "today_new": 3,
-    "today_added": 3
+    "total_count": 61,
+    "last_updated": "2026-12-10T16:03:02Z",
+    "today_new": 1,
+    "today_added": 1
   },
   "ids": [
     "06ed47043b6f",
@@ -65,9 +65,18 @@
     "1178402f7e06",
     "d318a01be43f",
     "04ccba52dfd1",
-    "d9e39bbef3e4"
+    "d9e39bbef3e4",
+    "f7ded43d4906"
   ],
   "items": [
+    {
+      "id": "f7ded43d4906",
+      "title": "Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs",
+      "publish_date": "2026-12-09",
+      "category": "学术论文",
+      "is_backdoor": false,
+      "source": "arXiv Backdoor-Generic"
+    },
     {
       "id": "d318a01be43f",
       "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
