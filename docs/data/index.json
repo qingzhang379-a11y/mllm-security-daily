@@ -1,7 +1,7 @@
 {
   "meta": {
-    "total_count": 61,
-    "last_updated": "2026-12-10T16:03:02Z",
+    "total_count": 62,
+    "last_updated": "2026-12-11T17:14:53Z",
     "today_new": 1,
     "today_added": 1
   },
@@ -66,9 +66,18 @@
     "d318a01be43f",
     "04ccba52dfd1",
     "d9e39bbef3e4",
-    "f7ded43d4906"
+    "f7ded43d4906",
+    "c6062c7c082c"
   ],
   "items": [
+    {
+      "id": "c6062c7c082c",
+      "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+      "publish_date": "2026-12-10",
+      "category": "学术论文",
+      "is_backdoor": true,
+      "source": "arXiv Backdoor-Generic"
+    },
     {
       "id": "f7ded43d4906",
       "title": "Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs",

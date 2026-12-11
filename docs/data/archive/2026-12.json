@@ -51,5 +51,32 @@
     "category_tag": "security",
     "is_safe": true,
     "collected_at": "2026-12-10T16:03:02Z"
+  },
+  {
+    "id": "c6062c7c082c",
+    "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+    "abstract": "Vision-language retrieval-augmented generation (VL-RAG) pipelines are widely adopted to improve the performance of vision-language models (VLMs) on knowledge-intensive tasks. However, the addition of an external vision-language knowledge base introduces a new attack surface. To examine the security ",
+    "source": "arXiv Backdoor-Generic",
+    "source_type": "arxiv_api",
+    "publish_date": "2026-12-10",
+    "category": "学术论文",
+    "is_backdoor": true,
+    "tags": [
+      "cs.CR",
+      "后门专题",
+      "AI安全"
+    ],
+    "origin_url": "http://arxiv.org/abs/2612.16247v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16247v1",
+    "arxiv_id": "2612.16247",
+    "is_today_new": true,
+    "created_at": "2026-12-11",
+    "security_tags": [
+      "backdoor",
+      "security"
+    ],
+    "category_tag": "backdoor",
+    "is_safe": true,
+    "collected_at": "2026-12-11T17:14:53Z"
   }
 ]
