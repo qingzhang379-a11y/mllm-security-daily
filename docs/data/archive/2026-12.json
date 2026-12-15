@@ -78,5 +78,30 @@
     "category_tag": "backdoor",
     "is_safe": true,
     "collected_at": "2026-12-11T17:14:53Z"
+  },
+  {
+    "id": "6bbf1f9a262f",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "abstract": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the ex",
+    "source": "Microsoft Research",
+    "source_type": "rss",
+    "publish_date": "2026-12-14",
+    "category": "官方新闻",
+    "is_backdoor": false,
+    "tags": [
+      "Research Blog",
+      "AI安全"
+    ],
+    "origin_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "pdf_url": "",
+    "arxiv_id": "",
+    "is_today_new": true,
+    "created_at": "2026-12-15",
+    "security_tags": [
+      "security"
+    ],
+    "category_tag": "security",
+    "is_safe": true,
+    "collected_at": "2026-12-15T20:56:32Z"
   }
 ]

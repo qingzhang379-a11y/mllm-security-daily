@@ -1,10 +1,35 @@
 {
   "meta": {
-    "total": 6,
+    "total": 8,
     "range": "last 30 days",
-    "last_updated": "2026-12-14T16:27:32Z"
+    "last_updated": "2026-12-15T20:56:32Z"
   },
   "news": [
+    {
+      "id": "6bbf1f9a262f",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "abstract": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the ex",
+      "source": "Microsoft Research",
+      "source_type": "rss",
+      "publish_date": "2026-12-14",
+      "category": "官方新闻",
+      "is_backdoor": false,
+      "tags": [
+        "Research Blog",
+        "AI安全"
+      ],
+      "origin_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "pdf_url": "",
+      "arxiv_id": "",
+      "is_today_new": true,
+      "created_at": "2026-12-15",
+      "security_tags": [
+        "security"
+      ],
+      "category_tag": "security",
+      "is_safe": true,
+      "collected_at": "2026-12-15T20:56:32Z"
+    },
     {
       "id": "c6062c7c082c",
       "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
@@ -166,6 +191,34 @@
       "category_tag": "backdoor",
       "is_safe": true,
       "collected_at": "2026-11-17T09:48:19Z"
+    },
+    {
+      "id": "60bdb4590caa",
+      "title": "HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection",
+      "abstract": "Vision-Language Models (VLMs) are vulnerable to backdoor attacks introduced through data poisoning, making effective backdoor detection a critical security challenge. In this paper, we uncover a novel connection between VLM hallucinations and backdoor behaviors and exploit this connection for backdo",
+      "source": "arXiv Backdoor-Generic",
+      "source_type": "arxiv_api",
+      "publish_date": "2026-11-15",
+      "category": "学术论文",
+      "is_backdoor": true,
+      "tags": [
+        "cs.CR",
+        "cs.AI",
+        "后门专题",
+        "AI安全"
+      ],
+      "origin_url": "http://arxiv.org/abs/2611.19868v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.19868v2",
+      "arxiv_id": "2611.19868",
+      "is_today_new": true,
+      "created_at": "2026-12-15",
+      "security_tags": [
+        "backdoor",
+        "security"
+      ],
+      "category_tag": "backdoor",
+      "is_safe": true,
+      "collected_at": "2026-12-15T20:56:32Z"
     }
   ]
 }

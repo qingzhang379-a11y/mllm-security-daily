@@ -1,9 +1,9 @@
 {
   "meta": {
-    "total_count": 62,
-    "last_updated": "2026-12-14T16:27:32Z",
-    "today_new": 0,
-    "today_added": 0
+    "total_count": 64,
+    "last_updated": "2026-12-15T20:56:32Z",
+    "today_new": 2,
+    "today_added": 2
   },
   "ids": [
     "06ed47043b6f",
@@ -67,9 +67,19 @@
     "04ccba52dfd1",
     "d9e39bbef3e4",
     "f7ded43d4906",
-    "c6062c7c082c"
+    "c6062c7c082c",
+    "60bdb4590caa",
+    "6bbf1f9a262f"
   ],
   "items": [
+    {
+      "id": "6bbf1f9a262f",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "publish_date": "2026-12-14",
+      "category": "官方新闻",
+      "is_backdoor": false,
+      "source": "Microsoft Research"
+    },
     {
       "id": "c6062c7c082c",
       "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
@@ -112,6 +122,14 @@
     },
     {
       "id": "5dd4ca762457",
+      "title": "HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection",
+      "publish_date": "2026-11-15",
+      "category": "学术论文",
+      "is_backdoor": true,
+      "source": "arXiv Backdoor-Generic"
+    },
+    {
+      "id": "60bdb4590caa",
       "title": "HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection",
       "publish_date": "2026-11-15",
       "category": "学术论文",

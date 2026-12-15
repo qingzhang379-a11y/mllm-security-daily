@@ -207,5 +207,33 @@
     "category_tag": "security",
     "is_safe": true,
     "collected_at": "2026-12-01T18:11:23Z"
+  },
+  {
+    "id": "60bdb4590caa",
+    "title": "HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection",
+    "abstract": "Vision-Language Models (VLMs) are vulnerable to backdoor attacks introduced through data poisoning, making effective backdoor detection a critical security challenge. In this paper, we uncover a novel connection between VLM hallucinations and backdoor behaviors and exploit this connection for backdo",
+    "source": "arXiv Backdoor-Generic",
+    "source_type": "arxiv_api",
+    "publish_date": "2026-11-15",
+    "category": "学术论文",
+    "is_backdoor": true,
+    "tags": [
+      "cs.CR",
+      "cs.AI",
+      "后门专题",
+      "AI安全"
+    ],
+    "origin_url": "http://arxiv.org/abs/2611.19868v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.19868v2",
+    "arxiv_id": "2611.19868",
+    "is_today_new": true,
+    "created_at": "2026-12-15",
+    "security_tags": [
+      "backdoor",
+      "security"
+    ],
+    "category_tag": "backdoor",
+    "is_safe": true,
+    "collected_at": "2026-12-15T20:56:32Z"
   }
 ]
