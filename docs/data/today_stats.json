@@ -1,13 +1,7 @@
 {
-  "date": "2026-12-15",
-  "total_items": 2,
-  "backdoor_items": 1,
-  "category_breakdown": {
-    "学术论文": 1,
-    "官方新闻": 1
-  },
-  "sources": [
-    "arXiv Backdoor-Generic",
-    "Microsoft Research"
-  ]
+  "date": "2026-12-16",
+  "total_items": 0,
+  "backdoor_items": 0,
+  "category_breakdown": {},
+  "sources": []
 }
