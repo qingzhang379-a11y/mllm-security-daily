@@ -1,9 +1,9 @@
 {
   "meta": {
-    "total_count": 64,
-    "last_updated": "2026-12-21T07:59:52Z",
-    "today_new": 0,
-    "today_added": 0
+    "total_count": 65,
+    "last_updated": "2026-12-22T08:05:35Z",
+    "today_new": 1,
+    "today_added": 1
   },
   "ids": [
     "06ed47043b6f",
@@ -69,9 +69,18 @@
     "f7ded43d4906",
     "c6062c7c082c",
     "60bdb4590caa",
-    "6bbf1f9a262f"
+    "6bbf1f9a262f",
+    "a200b44fb04d"
   ],
   "items": [
+    {
+      "id": "a200b44fb04d",
+      "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+      "publish_date": "2026-12-21",
+      "category": "学术论文",
+      "is_backdoor": true,
+      "source": "arXiv Backdoor-Generic"
+    },
     {
       "id": "6bbf1f9a262f",
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
